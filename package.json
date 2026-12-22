@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/music_synth",
-  "version": "0.0.10",
+  "version": "0.0.11",
   "description": "Web soundfont synth for ScoreSmith: libfluidsynth (WebAssembly) in an AudioWorklet, as a SynthBackend",
   "author": "Sudobility",
   "license": "BUSL-1.1",
@@ -37,9 +37,9 @@
     "prepublishOnly": "bun run clean && bun run verify"
   },
   "peerDependencies": {
-    "@sudobility/music_types": "^0.13.72",
+    "@sudobility/music_types": "^0.13.73",
     "js-synthesizer": "^1.13.0",
-    "@sudobility/types": "^1.11.2"
+    "@sudobility/types": "^1.11.3"
   },
   "peerDependenciesMeta": {
     "js-synthesizer": {
@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@eslint/js": "~10.0.1",
-    "@sudobility/music_types": "^0.13.72",
+    "@sudobility/music_types": "^0.13.73",
     "@types/node": "~26.6.5",
     "@typescript-eslint/eslint-plugin": "~8.72.0",
     "@typescript-eslint/parser": "~8.72.0",
